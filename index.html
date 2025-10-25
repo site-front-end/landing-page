@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FuturistaComercial | Landing Page Futurista</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">Future<span>technology</span></h1>
+    <button class="scroll-btn" id="btn-ver-produtos">Ver Produtos</button>
+  </header>
+
+  <section class="sobre" id="sobre">
+    <h2>Bem-vindo ao Futuro do Comércio</h2>
+    <p id="typewriter"></p>
+  </section>
+
+  <section class="produtos oculto" id="produtos">
+    <button class="fechar-btn" id="btn-fechar-produtos">✖️ Fechar</button>
+    <h2>Nossos Produtos Criativos</h2>
+    <div class="cards">
+      <div class="card" onclick="mostrarDescricao(0)">
+        <i class="icon">⚙️</i>
+        <h3>Engrenagem Neural</h3>
+        <p class="descricao"></p>
+      </div>
+      <div class="card" onclick="mostrarDescricao(1)">
+        <i class="icon">💡</i>
+        <h3>Ideia Quântica</h3>
+        <p class="descricao"></p>
+      </div>
+      <div class="card" onclick="mostrarDescricao(2)">
+        <i class="icon">🌐</i>
+        <h3>Rede Sináptica</h3>
+        <p class="descricao"></p>
+      </div>
+      <div class="card" onclick="mostrarDescricao(3)">
+        <i class="icon">🛸</i>
+        <h3>Hover Module</h3>
+        <p class="descricao"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <h2>Entre em Contato</h2>
+    <form>
+      <input type="text" placeholder="Seu nome" required />
+      <input type="email" placeholder="Seu e-mail" required />
+      <textarea placeholder="Sua mensagem"></textarea>
+      <button type="button" onclick="showMessage()">Enviar</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 NeoCommerce. Simulação de portfólio futurista.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
